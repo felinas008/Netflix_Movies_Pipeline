@@ -22,7 +22,7 @@ import mysql.connector
 mydb = mysql.connector.connect(
     host="my-mysql-server.chcsiwom83g1.ap-south-1.rds.amazonaws.com",
     user="admin",
-    password="workbench",
+    password="MYSQL_PASSWORD",
     database="netflix_db"
 )
 
